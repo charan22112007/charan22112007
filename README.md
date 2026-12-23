@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## LeetCode activity
+
+[![LeetCode stats and submission heatmap](https://leetcard.jacoblin.cool/charan_sai_katta_?ext=heatmap)](https://leetcode.com/u/charan_sai_katta_/)
