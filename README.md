@@ -1,4 +1,4 @@
-![Charan Sai Katta — CSE Student | Problem Solving | Databases](https://capsule-render.vercel.app/api?type=rect&height=180&color=0:09090b,50:450a0a,100:b91c1c&text=Charan%20Sai%20Katta&fontColor=ffffff&fontSize=40&fontAlignY=35&desc=CSE%20Student%20%7C%20Problem%20Solving%20%7C%20Databases&descSize=16&descAlignY=60)
+![Charan Sai Venkata Raju Katta. CSE student | Problem solving](https://coderstatscard.vercel.app/api/card?type=banner&title=Charan+Sai+Venkata+Raju+Katta&subtitle=CSE+student+%7C+Problem+solving&from=3c0000&to=960f14)
 
 # Hi, I'm Charan Sai Katta
 
@@ -25,3 +25,14 @@ My focus includes data structures and algorithms, object-oriented programming an
 ## LeetCode activity
 
 [![LeetCode stats and submission heatmap](https://leetcard.jacoblin.cool/charan_sai_katta_?ext=heatmap)](https://leetcode.com/u/charan_sai_katta_/)
+## Coding profiles
+
+[GeeksforGeeks](https://www.geeksforgeeks.org/profile/charan2206rw/) | [CodeChef](https://www.codechef.com/users/charan22112007) | [HackerRank](https://www.hackerrank.com/profile/charan22112007)
+
+### CodeChef submissions
+
+[![CodeChef submission heatmap](https://coderstatscard.vercel.app/api/card?platform=codechef&username=charan22112007&type=heatmap&theme=ember)](https://www.codechef.com/users/charan22112007)
+
+### HackerRank achievements
+
+[![HackerRank badges and certificates](https://hackerrank-stats-card.netlify.app/api/hackerrank-card?username=charan22112007)](https://www.hackerrank.com/profile/charan22112007)
