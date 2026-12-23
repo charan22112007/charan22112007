@@ -29,6 +29,12 @@ My focus includes data structures and algorithms, object-oriented programming an
 
 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/charan2206rw/) | [CodeChef](https://www.codechef.com/users/charan22112007) | [HackerRank](https://www.hackerrank.com/profile/charan22112007)
 
+### GeeksforGeeks activity
+
+[![GeeksforGeeks stats](https://gfgstatscard.vercel.app/charan2206rw)](https://www.geeksforgeeks.org/profile/charan2206rw/)
+
+*Streak: personal longest / global longest*
+
 ### CodeChef submissions
 
 [![CodeChef submission heatmap](https://coderstatscard.vercel.app/api/card?platform=codechef&username=charan22112007&type=heatmap&theme=ember)](https://www.codechef.com/users/charan22112007)
