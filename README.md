@@ -23,8 +23,13 @@ My focus includes data structures and algorithms, object-oriented programming an
 [LinkedIn](https://www.linkedin.com/in/charansaikatta/) | [LeetCode](https://leetcode.com/u/charan_sai_katta_/)
 
 ## LeetCode activity
+## LeetCode activity
 
-[![LeetCode stats and submission heatmap](https://leetcard.jacoblin.cool/charan_sai_katta_?ext=heatmap)](https://leetcode.com/u/charan_sai_katta_/)
+<p align="center">
+  <a href="https://leetcode.com/u/charan_sai_katta_/">
+    <img src="https://leetcard.jacoblin.cool/charan_sai_katta_?ext=heatmap" alt="LeetCode stats and submission heatmap" />
+  </a>
+</p>
 ## Coding profiles
 
 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/charan2206rw/) | [CodeChef](https://www.codechef.com/users/charan22112007) | [HackerRank](https://www.hackerrank.com/profile/charan22112007)
