@@ -6,6 +6,16 @@ I'm a B.Tech Computer Science and Engineering student at Aditya University. I bu
 
 ## What I'm learning
 
+<p align="center">
+  <a href="./Resume.pdf">
+    <img src="https://img.shields.io/badge/View%20Resume-B91C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Resume"/>
+  </a>
+  <a href="https://raw.githubusercontent.com/charan22112007/charan22112007/main/Resume.pdf">
+    <img src="https://img.shields.io/badge/Download%20Resume-18181B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download Resume"/>
+  </a>
+</p>
+
+
 My focus includes data structures and algorithms, object-oriented programming and database design. I work with C, C++, Python and SQL, and I'm exploring data analysis, Java and web development.
 
 ![C](https://img.shields.io/badge/C-B91C1C?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-18181B?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-B91C1C?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-18181B?style=for-the-badge)
