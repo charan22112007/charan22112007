@@ -36,14 +36,29 @@ My focus includes data structures and algorithms, object-oriented programming an
 
 ### GeeksforGeeks activity
 
-[![GeeksforGeeks stats](https://gfgstatscard.vercel.app/charan2206rw)](https://www.geeksforgeeks.org/profile/charan2206rw/)
+<p align="center">
+  <a href="https://www.geeksforgeeks.org/profile/charan2206rw/">
+    <img src="https://gfgstatscard.vercel.app/charan2206rw" alt="GeeksforGeeks stats" />
+  </a>
+</p>
 
+<p align="center">
+  <i>Streak: personal longest / global longest</i>
+</p>
 *Streak: personal longest / global longest*
 
 ### CodeChef submissions
 
-[![CodeChef submission heatmap](https://coderstatscard.vercel.app/api/card?platform=codechef&username=charan22112007&type=heatmap&theme=ember)](https://www.codechef.com/users/charan22112007)
+<p align="center">
+  <a href="https://www.codechef.com/users/charan22112007">
+    <img src="https://coderstatscard.vercel.app/api/card?platform=codechef&username=charan22112007&type=heatmap&theme=ember" alt="CodeChef submission heatmap" />
+  </a>
+</p>
 
 ### HackerRank achievements
 
-[![HackerRank badges and certificates](https://hackerrank-stats-card.netlify.app/api/hackerrank-card?username=charan22112007)](https://www.hackerrank.com/profile/charan22112007)
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/charan22112007">
+    <img src="https://hackerrank-stats-card.netlify.app/api/hackerrank-card?username=charan22112007" alt="HackerRank badges and certificates" />
+  </a>
+</p>
