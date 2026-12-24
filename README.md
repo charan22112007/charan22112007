@@ -1,4 +1,4 @@
-![Charan Sai Venkata Raju Katta.](https://coderstatscard.vercel.app/api/card?type=banner&title=Charan+Sai+Venkata+Raju+Katta&subtitle=CSE+student+%7C+Problem+solving&from=3c0000&to=960f14)
+![Charan Sai Venkata Raju Katta.](https://coderstatscard.vercel.app/api/card?type=banner&title=Charan+Sai+Venkata+Raju+Katta&from=3c0000&to=960f14)
 
 # Hi, I'm Charan Sai Katta
 
